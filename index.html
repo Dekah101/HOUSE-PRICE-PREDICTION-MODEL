@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>House Price Prediction</title>
+</head>
+<body>
+    <h2>House Price Prediction System</h2>
+
+    <form action="/predict" method="post">
+        <input name="MedInc" placeholder="Median Income" required><br>
+        <input name="HouseAge" placeholder="House Age" required><br>
+        <input name="AveRooms" placeholder="Average Rooms" required><br>
+        <input name="Population" placeholder="Population" required><br>
+        <input name="Latitude" placeholder="Latitude" required><br>
+        <input name="Longitude" placeholder="Longitude" required><br><br>
+        <button type="submit">Predict</button>
+    </form>
+
+    <h3>{{ prediction_text }}</h3>
+</body>
+</html>
